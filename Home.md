@@ -1,6 +1,9 @@
 
 
             Welcome to the i_principal_central wiki!
+          
+            i principal central
+
 
 
             i am i
